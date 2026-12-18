@@ -1,8 +1,8 @@
 # Cauai Capozzoli
 
-![Zeros and ones forming a green sprout](assets/binary-sprout.gif)
+![Binary Sprout Animation](assets/binary-sprout.gif)
 
-                         **Data & AI Strategy · Decision Intelligence · Data Architecture · Leadership**
+**Data & AI Strategy · Decision Intelligence · Data Architecture · Leadership**
 
 I design and lead the development of data-driven systems that support strategic, tactical and operational decision-making.
 
