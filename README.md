@@ -18,7 +18,7 @@ With professional experience in Brazil and Angola, I bring a multidisciplinary b
 | **Decision Intelligence** | Developing systems to support business decisions |
 | **Artificial Intelligence** | Predictive modeling, machine learning and intelligent automation |
 | **Business Strategy** | Translating business objectives into technological solutions |
-| **Technical Leadership** | Leading projects, structuring teams and managing data initiatives |
+| **Technical Leadership** | Leading projects, structuring  and managing data initiatives |
 
 ---
 
@@ -39,6 +39,6 @@ Com experiência profissional no Brasil e em Angola, possuo uma formação multi
 | **Inteligência de decisão** | Desenvolvimento de sistemas de apoio à tomada de decisões empresariais |
 | **Inteligência artificial** | Modelagem preditiva, aprendizado de máquina e automação inteligente |
 | **Estratégia empresarial** | Tradução de objetivos de negócio em soluções tecnológicas |
-| **Liderança técnica** | Liderança de projetos, estruturação de equipes e gestão de iniciativas de dados |
+| **Liderança técnica** | Liderança de projetos, estruturação e gestão de iniciativas de dados |
 
 </details>
