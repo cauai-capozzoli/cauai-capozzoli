@@ -22,6 +22,19 @@ With professional experience in Brazil and Angola, I bring a multidisciplinary b
 
 ---
 
+
+## Portfolio
+
+Currently developing a professional portfolio focused on data architecture, artificial intelligence, business analytics and decision support systems.
+
+### Current project
+
+**Margem da Safra — Agricultural Profitability Intelligence**
+
+An economic analysis of agricultural production costs, profitability, regional competitiveness and market dynamics in Brazil.
+
+*Status: In development.*
+
 <details>
 <summary><strong>Leia em português</strong></summary>
 
